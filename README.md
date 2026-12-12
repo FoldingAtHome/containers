@@ -11,8 +11,13 @@ utilities to exec in and be able to debug any problems.
 
 ## Containers
 
-* GPU container (NVIDIA) - [fah-gpu](fah-gpu/)
-* GPU container (AMD) - [fah-gpu-amd](fah-gpu-amd/)
+* Client v8 (NVIDIA, AMD, or both) - [fah-gpu-bastet](fah-gpu-bastet/)
+* Client v7 (NVIDIA) - [fah-gpu](fah-gpu/)
+* Client v7 (AMD) - [fah-gpu-amd](fah-gpu-amd/)
+
+For v8, follow the [Bastet setup guide](fah-gpu-bastet/README.md).
+Bastet stores its settings in `client.db`. The design rules and operating
+instructions below describe the v7 containers.
 
 ## Deployments
 
