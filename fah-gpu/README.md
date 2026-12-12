@@ -23,8 +23,9 @@ persistent storage mounted into /fah and careful lifecycle management to
 avoid losing or wasting work. The config.xml also contains client state, so
 must be managed that way.
 
-CUDA 9.2 is used as a base for greater compatibility - for the details, see:
-[CUDA Compatibility](https://docs.nvidia.com/deploy/cuda-compatibility/index.html)
+The `FROM` line in the [Dockerfile](Dockerfile) specifies the CUDA version
+for this v7 container. For driver requirements, see
+[NVIDIA's guide](https://docs.nvidia.com/deploy/cuda-compatibility/index.html).
 
 This document uses Docker as the example runtime but others are also
 supported. Read the [Other Runtimes](#other-runtimes) section for Singularity
